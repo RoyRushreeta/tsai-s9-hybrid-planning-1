@@ -1,0 +1,53 @@
+[
+  {
+    "timestamp": 1762952242.4048815,
+    "type": "run_metadata",
+    "text": "Started new session with input: Find the ASCII values of characters in INDIA and then return sum of exponentials of those values. at 2025-11-12T12:57:22.404881",
+    "tool_name": null,
+    "tool_args": null,
+    "tool_result": null,
+    "final_answer": null,
+    "tags": [
+      "run_start"
+    ],
+    "success": null,
+    "metadata": {
+      "start_time": "2025-11-12T18:27:22.404881",
+      "step": 0
+    }
+  },
+  {
+    "timestamp": 1762952253.8252025,
+    "type": "run_metadata",
+    "text": "Started new session with input: Find the ASCII values of characters in INDIA and then return sum of exponentials of those values. at 2025-11-12T12:57:33.825202",
+    "tool_name": null,
+    "tool_args": null,
+    "tool_result": null,
+    "final_answer": null,
+    "tags": [
+      "run_start"
+    ],
+    "success": null,
+    "metadata": {
+      "start_time": "2025-11-12T18:27:33.825202",
+      "step": 0
+    }
+  },
+  {
+    "timestamp": 1762952389.4420094,
+    "type": "run_metadata",
+    "text": "Started new session with input: Find the ASCII values of characters in INDIA and then return sum of exponentials of those values. at 2025-11-12T12:59:49.442009",
+    "tool_name": null,
+    "tool_args": null,
+    "tool_result": null,
+    "final_answer": null,
+    "tags": [
+      "run_start"
+    ],
+    "success": null,
+    "metadata": {
+      "start_time": "2025-11-12T18:29:49.442009",
+      "step": 0
+    }
+  }
+]
